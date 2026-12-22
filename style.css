@@ -1,0 +1,40 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    position: absolute;
+    top: 25px;
+    width: 100%;
+    font-size: 40px;
+    letter-spacing: 5px;
+    color: white;
+    text-shadow: 0 0 15px hotpink;
+    z-index: 2;
+}
+
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+.instruction {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    color: pink;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
